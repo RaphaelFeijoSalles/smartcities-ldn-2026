@@ -1,4 +1,10 @@
-# Smart Cities Londrina 2026 — equipe AI-First
+# Origem Única | Smart Cities Londrina 2026
+
+Projeto desenvolvido em equipe durante o Smart Cities Hackathon de Londrina. O MVP escolhido explora governança e conciliação de dados públicos, inicialmente no domínio de habitação. Este repositório reúne protótipos, documentação, dados e registros de decisão.
+
+**[Abrir protótipo](https://raphaelfeijosalles.github.io/smartcities-ldn-2026/tools/origem-unica/)** · **[Documentação do backend](prototypes/origem-unica/backend/README.md)** · **[Importação de dados](prototypes/origem-unica/backend/DATA_IMPORT.md)**
+
+O estado registrado abaixo é histórico, de novembro de 2026; disponibilidade do deploy e evolução posterior devem ser verificadas separadamente.
 
 > **ESTADO ATUAL — 15/11/2026:** produto escolhido: **Origem Única**, governança e conciliação de dados públicos, com primeiro caso em **Habitação (SNHIS/MCMV)**. O texto histórico de brainstorm abaixo é um registro anterior à escolha e não descreve a fase atual.
 >
@@ -7,7 +13,7 @@
 > **Integração 15/11:** PRs #43, #45–#48, #50–#52, #55–#59 (exceto #53 e #54, que são issues resolvidas pela PR #59) integradas; #7, #9, #10, #12–#15 são pesquisas históricas. **Backend Render:** versão combinada anterior aos novos merges de documentação; conferir deploy. **Pendente:** Issue #49 (interface/API restrita para importação e revisão); QA independente e coleta SIGLON real; análise IA paga deve continuar desabilitada até storage persistente, credenciais e validação controlada. **Referência:** Londrina REGULAR no snapshot SNHIS 20/10/2026; MCMV 42 linhas no snapshot 30/06/2026, não 42 empreendimentos únicos.
 
 
-## HOJE: decisão e início do MVP — 14/11
+## Histórico: decisão e início do MVP — 14/11
 
 **[Plano rápido dos 5 integrantes e handoff de Miguel → João às 13h](docs/team/START_NOW_20261114.md)** · [Issue #2 para registrar a escolha](https://github.com/RaphaelFeijoSalles/smartcities-ldn-2026/issues/2).
 
@@ -21,7 +27,7 @@
 
 
 
-> **Fase: decisão do brainstorm + spike técnico isolado.** Ainda não há produto escolhido; a PR #18 contém um protótipo EcoVisão com dados sintéticos, não um MVP oficialmente aprovado. O objetivo deste repositório é permitir que todos colaborem sem travar no Git, com pesquisa rastreável, tarefas curtas e IA com escopo seguro.
+> **Registro anterior à escolha de Origem Única: brainstorm + spike técnico isolado.** Naquele momento ainda não havia produto escolhido; a PR #18 contém um protótipo EcoVisão com dados sintéticos, não um MVP oficialmente aprovado. O objetivo deste repositório é permitir que todos colaborem sem travar no Git, com pesquisa rastreável, tarefas curtas e IA com escopo seguro.
 
 **Evento:** Smart Cities Hackathon, Londrina, 13–15/11/2026. Tema divulgado: **Transformação Digital na Gestão Pública**. O regulamento/desafios oficiais específicos ainda precisam ser confirmados na abertura. Não confundir hipóteses deste repositório com desafios oficiais.
 
